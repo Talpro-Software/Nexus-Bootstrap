@@ -1,3 +1,5 @@
 # setup.ps1 runs on Windows PowerShell — keep CRLF line endings.
 *.ps1 text eol=crlf
+# setup.sh runs on macOS/Linux — force LF (CRLF breaks bash scripts).
+*.sh  text eol=lf
 * text=auto
